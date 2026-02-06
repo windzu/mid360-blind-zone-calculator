@@ -1,0 +1,12 @@
+[project]
+name = "mid360-filter-calculator"
+version = "0.1.0"
+description = "Mid360 LiDAR vehicle body filter angle calculator for removing ghost points caused by exterior reflections"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.2",
+]
+
+[project.scripts]
+calculate-filter = "calculate_filter_angles:main"

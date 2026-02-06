@@ -1,0 +1,82 @@
+{
+  "lidar_summary_info" : {
+    "lidar_type": 8
+  },
+  "MID360": {
+    "lidar_net_info" : {
+      "cmd_data_port": 56100,
+      "push_msg_port": 56200,
+      "point_data_port": 56300,
+      "imu_data_port": 56400,
+      "log_data_port": 56500
+    },
+    "host_net_info" : {
+      "cmd_data_ip" : "192.168.1.5",
+      "cmd_data_port": 56101,
+      "push_msg_ip": "192.168.1.5",
+      "push_msg_port": 56201,
+      "point_data_ip": "192.168.1.5",
+      "point_data_port": 56301,
+      "imu_data_ip" : "192.168.1.5",
+      "imu_data_port": 56401,
+      "log_data_ip" : "0.0.0.0",
+      "log_data_port": 56501
+    }
+  },
+  "lidar_configs" : [
+    {
+      "ip" : "192.168.1.101",
+      "pcl_data_type" : 1,
+      "pattern_mode" : 0,
+      "extrinsic_parameter" : {
+        "roll": -175.785939586495,
+        "pitch": -16.120701520355,
+        "yaw": 47.640639304757,
+        "x": 2102,
+        "y": 718,
+        "z": 1180
+      }
+    },
+    {
+      "ip" : "192.168.1.102",
+      "pcl_data_type" : 1,
+      "pattern_mode" : 0,
+      "extrinsic_parameter" : {
+        "roll": 173.446353623937,
+        "pitch": -13.505544003448,
+        "yaw": 132.023418469589,
+        "x": -574,
+        "y": 688,
+        "z": 1162
+      }
+    },
+    {
+      "ip" : "192.168.1.103",
+      "pcl_data_type" : 1,
+      "pattern_mode" : 0,
+      "extrinsic_parameter" : {
+        "roll": -177.045857275343,
+        "pitch": -17.717075110987,
+        "yaw": -52.367308258958,
+        "x": 2109,
+        "y": -735,
+        "z": 1172
+      }
+    },
+    {
+      "ip" : "192.168.1.104",
+      "pcl_data_type" : 1,
+      "pattern_mode" : 0,
+      "extrinsic_parameter" : {
+        "roll": -170.088215340334,
+        "pitch": -7.62872967329,
+        "yaw": -135.790453144463,
+        "x": -574,
+        "y": -718,
+        "z": 1148
+      }
+    } 
+  ]
+}
+
+
